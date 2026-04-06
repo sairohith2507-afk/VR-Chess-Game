@@ -1,0 +1,25 @@
+# Unity folders
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+
+# Large files
+*.mp4
+*.mov
+*.avi
+
+# Images (optional if too big)
+*.psd
+
+# IDE
+.vs/
+*.csproj
+*.sln
+
+# OS
+.DS_Store
+Thumbs.db
